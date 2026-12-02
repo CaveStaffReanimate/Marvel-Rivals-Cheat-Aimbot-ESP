@@ -28,4 +28,4 @@ To get the latest version of the tool, including binaries and updates, please vi
 👉 **[Download from Releases](../../releases)**
 
 *Note: Make sure to use the provided free 7-day key during your initial setup.*
-       
+        
